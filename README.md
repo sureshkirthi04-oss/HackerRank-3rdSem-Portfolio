@@ -50,3 +50,6 @@ Screenshots of accepted submissions and HackerRank badges will be added here.
 ## Conclusion
 
 This activity helped improve my programming skills, logical thinking, problem-solving ability, and understanding of time and space complexity using C++.
+
+![BADGES](badges.png)
+
